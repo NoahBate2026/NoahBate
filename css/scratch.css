@@ -1,0 +1,169 @@
+/* =========================================================
+   FROM-SCRATCH STYLESHEET FOR FORMULA 1 PAGE (NO BOOTSTRAP)
+   ========================================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #101218;
+    color: #EAECEF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header & Navigation Bar Div */
+.top-nav-bar {
+    background-color: #181B24;
+    border-bottom: 3px solid #E10600;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.top-nav-bar a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-left: 20px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.top-nav-bar a:hover {
+    background-color: #E10600;
+    color: #FFFFFF;
+}
+
+/* Hero Banner Div */
+.hero-banner {
+    background: linear-gradient(135deg, #1A1E29 0%, #2B1215 100%);
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 1px solid #2C3140;
+}
+
+.hero-banner h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+    font-size: 2.6rem;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-subtitle {
+    color: #B4BCC8;
+    font-size: 1.15rem;
+    max-width: 720px;
+    margin: 0 auto 25px auto;
+}
+
+.f1-logo-img {
+    width: 240px;
+    max-width: 80%;
+    height: auto;
+    background-color: #FFFFFF;
+    padding: 14px 24px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* Main Content Wrapper Div */
+.main-content-wrapper {
+    max-width: 1040px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* Content Card Div */
+.content-section-card {
+    background-color: #181B24;
+    border: 1px solid #2A2F3D;
+    border-left: 5px solid #E10600;
+    border-radius: 10px;
+    padding: 28px 32px;
+    margin-bottom: 32px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.content-section-card h2 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+    color: #FF4D47;
+    margin-top: 0;
+    font-size: 1.65rem;
+}
+
+/* List Styling */
+ol.f1-ordered-list {
+    color: #FFFFFF;
+    font-weight: 600;
+    padding-left: 22px;
+}
+
+ol.f1-ordered-list > li {
+    margin-bottom: 16px;
+}
+
+ul.f1-nested-list {
+    color: #C7CEDB;
+    font-weight: 400;
+    margin-top: 8px;
+    list-style-type: disc;
+}
+
+ul.f1-nested-list li {
+    margin-bottom: 6px;
+}
+
+/* Responsive Media & Tableau Container Div */
+.media-embed-box {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid #323848;
+    margin-top: 15px;
+}
+
+.media-embed-box iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tableau-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+/* Footer Div */
+.scratch-footer {
+    background-color: #181B24;
+    border-top: 2px solid #2A2F3D;
+    text-align: center;
+    padding: 24px;
+    color: #9AA3B2;
+    font-size: 0.95rem;
+}
+
+.anchor-link {
+    color: #FF4D47;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.anchor-link:hover {
+    text-decoration: underline;
+}

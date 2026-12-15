@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formula 1 Racing - From Scratch</title>
+    <link rel="stylesheet" href="css/scratch.css" />
+</head>
+<body id="top">
+
+    <!-- Top Navigation Div -->
+    <div class="top-nav-bar">
+        <div class="nav-brand">
+            <a href="index.html" style="margin-left: 0; font-size: 1.1rem; color: #FF4D47;">&larr; Back to Professional Site</a>
+        </div>
+        <div class="nav-links">
+            <a href="#strategy-section">Race Strategy</a>
+            <a href="#video-section">F1 Video</a>
+            <a href="#tableau-section">Tableau Telemetry</a>
+            <a href="app.html" style="background-color: #E10600;">Play F1 Snake App &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Hero Header Div -->
+    <div class="hero-banner">
+        <img 
+            class="f1-logo-img" 
+            src="https://upload.wikimedia.org/wikipedia/commons/3/33/F1.svg" 
+            alt="Official Formula 1 Logo" 
+        />
+        <h1>Formula 1: Speed, Engineering &amp; Strategy</h1>
+        <p class="hero-subtitle">
+            An inside look at why Formula 1 stands at the pinnacle of motorsport—combining hybrid aerodynamics, split-second pit wall calls, and driver precision.
+        </p>
+    </div>
+
+    <!-- Main Content Div -->
+    <div class="main-content-wrapper">
+
+        <!-- Section 1: Nested Lists -->
+        <div class="content-section-card" id="strategy-section">
+            <h2>Core Pillars of a Grand Prix Weekend</h2>
+            <p>Winning a Formula 1 race requires synchronizing engineering data with real-time execution across three critical phases:</p>
+            <ol class="f1-ordered-list">
+                <li>Qualifying &amp; Aerodynamic Setup
+                    <ul class="f1-nested-list">
+                        <li>Balancing straight-line top speed against high-downforce cornering grip.</li>
+                        <li>Managing battery deployment and Drag Reduction System (DRS) zones during flying laps.</li>
+                        <li>Selecting optimal ride height to maximize ground-effect floor suction without excessive plank wear.</li>
+                    </ul>
+                </li>
+                <li>Tire Compound &amp; Pit Stop Strategy
+                    <ul class="f1-nested-list">
+                        <li>Soft (Red): Maximum single-lap grip with rapid thermal degradation.</li>
+                        <li>Medium (Yellow): Balanced durability and pace for long opening stints.</li>
+                        <li>Hard (White): High-endurance compound built for one-stop race strategies.</li>
+                    </ul>
+                </li>
+                <li>Race-Day Execution &amp; Telemetry
+                    <ul class="f1-nested-list">
+                        <li>Monitoring live brake temperatures, fuel deltas, and tire wear from the pit wall.</li>
+                        <li>Executing sub-2.5-second pit stops to undercut or overcut rival constructors.</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <!-- Section 2: Embedded YouTube Video -->
+        <div class="content-section-card" id="video-section">
+            <h2>On-Track Action &amp; Formula 1 Breakdown</h2>
+            <p>Watch this Formula 1 feature directly below (note: YouTube embeds require an active HTTP/HTTPS host such as GitHub Pages or VS Code Live Server).</p>
+            <div class="media-embed-box">
+                <iframe 
+                    src="https://www.youtube.com/embed/we4VBW99LoU" 
+                    title="Formula 1 YouTube Video" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <!-- Section 3: Live Interactive Tableau Visualization -->
+        <div class="content-section-card" id="tableau-section">
+            <h2>Interactive Tableau Visualization: Lewis Hamilton (Mercedes to Ferrari)</h2>
+            <p>Explore the live interactive Tableau Public dashboard below comparing Lewis Hamilton's career statistics and historic transition from Mercedes to Ferrari.</p>
+            <div class="tableau-wrapper">
+                <div class="tableauPlaceholder" id="vizLewisFerrari" style="position: relative; width: 100%;">
+                    <noscript>
+                        <a href="https://public.tableau.com/app/profile/naresh.suglani/viz/LewisHamiltonMercedestoFerrari/LewisFerrari">
+                            <img alt="Lewis Hamilton Mercedes to Ferrari" src="https://public.tableau.com/static/images/Le/LewisHamiltonMercedestoFerrari/LewisFerrari/1_rss.png" style="border: none;" />
+                        </a>
+                    </noscript>
+                    <object class="tableauViz" style="display: none;">
+                        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                        <param name="embed_code_version" value="3" />
+                        <param name="site_root" value="" />
+                        <param name="name" value="LewisHamiltonMercedestoFerrari/LewisFerrari" />
+                        <param name="tabs" value="no" />
+                        <param name="toolbar" value="yes" />
+                        <param name="static_image" value="https://public.tableau.com/static/images/Le/LewisHamiltonMercedestoFerrari/LewisFerrari/1.png" />
+                        <param name="animate_transition" value="yes" />
+                        <param name="display_static_image" value="yes" />
+                        <param name="display_spinner" value="yes" />
+                        <param name="display_overlay" value="yes" />
+                        <param name="display_count" value="yes" />
+                        <param name="language" value="en-US" />
+                    </object>
+                </div>
+                <script type="text/javascript">
+                    var divElement = document.getElementById("vizLewisFerrari");
+                    var vizElement = divElement.getElementsByTagName("object")[0];
+                    vizElement.style.width = "100%";
+                    vizElement.style.height = "820px";
+                    var scriptElement = document.createElement("script");
+                    scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+                    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+                </script>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer with On-Page Anchor & App Link -->
+    <div class="scratch-footer">
+        <p>
+            <a class="anchor-link" href="#top">&uarr; Back to Top of Page</a>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            <a class="anchor-link" href="app.html">Launch F1 Pit Wall Snake Game &rarr;</a>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            <a class="anchor-link" href="index.html">Return to Noah Bateman's Portfolio</a>
+        </p>
+        <p style="margin-top: 10px; font-size: 0.85rem;">Created from scratch in HTML &amp; CSS &middot; Noah Bateman 2026</p>
+    </div>
+
+</body>
+</html>
